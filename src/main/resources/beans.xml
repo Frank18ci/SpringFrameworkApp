@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="exampleSeller" class="org.carpio.com.demoappv1.domain.Seller">
+        <constructor-arg index="0" value="tienda XCOMPUX"/>
+        <constructor-arg index="1" value="MI tienda"/>
+        <constructor-arg index="2" ref="exampleProduct"/>
+    </bean>
+    <bean id="exampleOnlySeller" class="org.carpio.com.demoappv1.domain.Seller">
+        <constructor-arg index="0" ref="exampleProduct"/>
+    </bean>
+
+    <bean id="exampleProduct" class="org.carpio.com.demoappv1.domain.Product">
+        <constructor-arg index="0" value="Teclado"/>
+        <constructor-arg index="1" value="35.5"/>
+    </bean>
+
+</beans>
