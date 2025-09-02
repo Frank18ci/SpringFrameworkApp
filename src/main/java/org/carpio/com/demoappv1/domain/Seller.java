@@ -15,9 +15,19 @@ public class Seller {
         this.product = product;
     }
 
+    public Seller(String name, String store) {
+        this.name = name;
+        this.store = store;
+    }
+    public Seller() {
+    }
+
     public void showSellerInfo() {
         System.out.println("Seller: " + name + ", Store: " + store);
         System.out.println("Product: " + product.getName() + ", Price: $" + product.getPrice());
+    }
+    public void showSellerInfo2() {
+        System.out.println("Seller: " + name + ", Store: " + store);
     }
 
     public void setStore(String store) {
@@ -27,4 +37,5 @@ public class Seller {
     public void setName(String name) {
         this.name = name;
     }
+
 }

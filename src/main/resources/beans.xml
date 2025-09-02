@@ -5,17 +5,21 @@
                            http://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <bean id="exampleSeller" class="org.carpio.com.demoappv1.domain.Seller">
-        <constructor-arg index="0" value="tienda XCOMPUX"/>
-        <constructor-arg index="1" value="MI tienda"/>
+        <constructor-arg index="0" value="Juan"/>
+        <constructor-arg index="1" value="Mi tienda 1"/>
         <constructor-arg index="2" ref="exampleProduct"/>
     </bean>
     <bean id="exampleOnlySeller" class="org.carpio.com.demoappv1.domain.Seller">
-        <constructor-arg index="0" ref="exampleProduct"/>
+        <constructor-arg index="0" value="Maria"/>
+        <constructor-arg index="1" value="MI tienda"/>
     </bean>
 
     <bean id="exampleProduct" class="org.carpio.com.demoappv1.domain.Product">
         <constructor-arg index="0" value="Teclado"/>
         <constructor-arg index="1" value="35.5"/>
+    </bean>
+    <bean id="exampleProduct2" class="org.carpio.com.demoappv1.domain.Seller">
+        <property name="name" value="Daniel"/>
     </bean>
 
 </beans>
